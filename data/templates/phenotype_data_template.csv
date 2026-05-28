@@ -1,0 +1,3 @@
+﻿strain_id,genome_accession,genome_fasta_path,acid_survival_rate_ph2_3h (%),acid_survival_rate_ph3_3h (%),bile_survival_rate_0.3pct_24h (%),bile_survival_rate_1pct_24h (%),adhesion_rate_caco2 (%),adhesion_rate_hct116 (%),antagonism_zone_ecoli_mm,antagonism_zone_salmonella_mm,antagonism_zone_listeria_mm,eps_yield_g_per_L,freeze_dry_survival_rate (%),antioxidant_dpph (%),cholesterol_reduction (%),notes
+STRAIN_001,GCA_XXXXXXX.1,/path/to/genome.fna.gz,,,,,,,,,,,,,"填写实验测量值，空白表示未测量"
+STRAIN_002,GCA_XXXXXXX.2,/path/to/genome2.fna.gz,,,,,,,,,,,,,"请参考README说明填写"

@@ -1,0 +1,6 @@
+﻿strain_id,genome_accession,genome_fasta_path,acid_survival_rate_ph2_3h (%),acid_survival_rate_ph3_3h (%),bile_survival_rate_0.3pct_24h (%),bile_survival_rate_1pct_24h (%),adhesion_rate_caco2 (%),adhesion_rate_hct116 (%),antagonism_zone_ecoli_mm,antagonism_zone_salmonella_mm,antagonism_zone_listeria_mm,eps_yield_g_per_L,freeze_dry_survival_rate (%),antioxidant_dpph (%),cholesterol_reduction (%),notes
+LGG,GCA_000196555.1,/mnt/shared-workspace/lab_fasta/GCA_000196555.1_genomic.fna.gz,45.2,78.5,62.3,38.1,42.5,38.2,12.5,14.2,16.8,0.85,72.3,45.6,28.4,"Lactobacillus rhamnosus GG - 经典益生菌参考株"
+WCFS1,GCA_000203855.1,/mnt/shared-workspace/lab_fasta/GCA_000203855.1_genomic.fna.gz,38.6,72.1,55.8,32.4,35.8,31.5,8.2,9.5,11.3,0.62,68.5,38.9,22.1,"Lactiplantibacillus plantarum WCFS1 - 模式菌株"
+NCFM,GCA_000011985.1,/mnt/shared-workspace/lab_fasta/GCA_000011985.1_genomic.fna.gz,52.3,85.2,71.4,45.6,48.2,44.1,15.3,17.8,19.2,0.45,78.9,52.3,35.6,"Lactobacillus acidophilus NCFM - 商业益生菌"
+DN-114001,GCA_000010005.1,/mnt/shared-workspace/lab_fasta/GCA_000010005.1_genomic.fna.gz,41.8,75.3,58.9,35.2,38.6,34.8,10.1,11.8,13.5,0.72,65.4,41.2,25.8,"Limosilactobacillus reuteri JCM 1112"
+BB536,GCA_000014445.1,/mnt/shared-workspace/lab_fasta/GCA_000014445.1_genomic.fna.gz,35.4,68.9,52.1,28.7,32.4,28.9,7.5,8.8,10.2,0.38,61.2,35.8,19.4,"Bifidobacterium longum BB536"

@@ -1,0 +1,6 @@
+strain_id,genome_size_bp,gc_content,ani_identity,bsh_gene_count,eps_cluster_present,bacteriocin_cluster_count,adhesion_gene_count,stress_response_gene_count,notes
+LP_WCFS1,3308274,44.5,99.8,4,1,2,8,12,Complete genome GCF_000203855.1
+LR_GG,3010111,46.7,99.9,2,1,1,6,9,Complete genome GCF_000026505.1
+LA_NCFM,1993564,34.7,99.5,3,0,1,5,7,Complete genome GCF_000011985.1
+BL_NCC2705,2256646,60.1,99.2,1,1,0,4,6,Complete genome GCF_000007525.1
+LRE_DSM20016,1999618,38.9,99.6,2,0,3,5,8,Complete genome GCF_000016825.1

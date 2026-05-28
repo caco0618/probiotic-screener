@@ -1,0 +1,69 @@
+# ============================================================
+# 乳酸菌筛选评分配置文件
+# 修改此文件可调整筛选规则、权重和归一化范围
+# ============================================================
+
+# ── 第一层：安全性一票否决规则 ──────────────────────────────
+hard_filters:
+ mobile_amr_gene_count_max: 0 # 移动耐药基因数上限（0 = 不允许）
+ virulence_gene_count_max: 0 # 毒力因子数上限（0 = 不允许）
+ hemolysis_allowed: # 允许的溶血结果（beta 溶血直接淘汰）
+ - "gamma"
+ - "negative"
+ - "none"
+ biogenic_amine_risk_allowed: # 允许的生物胺风险等级
+ - "no"
+ - "negative"
+ - "low"
+
+# ── 第二层：六维度权重（总和必须为 1.0）────────────────────
+weights:
+ genome_quality_score: 0.10 # 基因组质量（ANI、大小、GC）
+ gi_survival_score: 0.25 # 胃肠存活潜力（最重要，文献一致）
+ adhesion_score: 0.20 # 黏附定植潜力
+ antagonism_score: 0.20 # 拮抗活性
+ functional_score: 0.15 # 功能代谢潜力（BSH + EPS）
+ industrial_score: 0.10 # 工艺适应性（冻干存活）
+
+# ── 基因组质量维度参数 ──────────────────────────────────────
+genome_quality:
+ ani_min_threshold: 95.0 # ANI 低于此值得 0 分（物种鉴定不可靠）
+ ani_max_threshold: 100.0 # ANI 达到此值得满分
+ genome_size_min: 1500000 # 基因组大小合理下限（bp）
+ genome_size_max: 4500000 # 基因组大小合理上限（bp）
+ gc_min: 34.0 # 乳酸菌 GC 含量典型下限（%）
+ gc_max: 52.0 # 乳酸菌 GC 含量典型上限（%）
+
+# ── 表型指标归一化范围 ──────────────────────────────────────
+normalization:
+ acid_survival_rate:
+ min: 0
+ max: 100
+ bile_survival_rate:
+ min: 0
+ max: 100
+ adhesion_rate:
+ min: 0
+ max: 100
+ antagonism_score:
+ min: 0
+ max: 100
+ bsh_activity:
+ min: 0
+ max: 100
+ eps_yield:
+ min: 0
+ max: 100
+ freeze_dry_survival_rate:
+ min: 0
+ max: 100
+
+# ── 基因组特征加分规则 ──────────────────────────────────────
+scoring_rules:
+ amr_gene_penalty: 10 # 每个 AMR 基因扣分（用于参考，硬筛选已处理移动性）
+ virulence_gene_penalty: 20 # 每个毒力基因扣分（同上）
+ adhesion_gene_bonus_per_gene: 3 # 每个黏附基因加分（上限由 clip 控制）
+ stress_gene_bonus_per_gene: 2 # 每个应激响应基因加分
+ bacteriocin_bonus_per_cluster: 10 # 每个细菌素基因簇加分
+ bsh_gene_bonus_per_gene: 5 # 每个 BSH 基因加分
+ eps_cluster_bonus: 15 # EPS 基因簇存在加分

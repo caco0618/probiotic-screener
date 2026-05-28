@@ -1,0 +1,19 @@
+=== LAB Probiotic AI Model Training Log ===
+Data: 260 real NCBI LAB genomes (54 positive / 206 negative)
+Features: 258 dimensions (256 4-mer + GC% + genome_size_mb)
+Validation: 5-fold stratified cross-validation
+
+=== Model Performance ===
+ model auc_mean auc_std f1_mean f1_std accuracy_mean accuracy_std precision_mean recall_mean
+ XGBoost 0.989735 0.017960 0.897781 0.118653 0.957692 0.045913 0.877850 0.927273
+ CNN/MLP 0.636008 0.109472 0.180891 0.141781 0.688462 0.126398 0.228571 0.238182
+MultiTask 0.733964 0.115327 0.064103 0.087893 0.796154 0.010533 0.300000 0.036364
+ Stacking 0.973705 0.045282 0.897781 0.118653 0.957692 0.045913 0.877850 0.927273
+
+=== Notes ===
+- XGBoost: Best overall performance (AUC=0.9897), recommended for production
+- Stacking: Close second (AUC=0.9737), more robust
+- CNN/MLP: Lower performance on this dataset size (n=260), needs more data
+- MultiTask: Auxiliary tasks use simulated labels; real functional labels would improve this
+- Label source: PROBIO curated list + genus-based quota assignment
+- Next step: Add Bakta annotation features for functional gene matrix

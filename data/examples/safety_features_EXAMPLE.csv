@@ -1,0 +1,6 @@
+strain_id,amr_gene_count,mobile_amr_gene_count,virulence_gene_count,hemolysis_result,biogenic_amine_risk,plasmid_risk_level,notes
+LP_WCFS1,0,0,0,negative,low,low,"QPS status, no transferable resistance"
+LR_GG,1,0,0,negative,low,low,Intrinsic vancomycin resistance (non-transferable)
+LA_NCFM,0,0,0,negative,low,none,"GRAS status, FDA approved"
+BL_NCC2705,0,0,0,negative,low,none,"QPS status, infant-safe"
+LRE_DSM20016,0,0,0,negative,low,low,"GRAS status, reuterin producer"

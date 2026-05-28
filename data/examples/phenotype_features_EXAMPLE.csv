@@ -1,0 +1,6 @@
+strain_id,acid_survival_rate,bile_survival_rate,adhesion_rate,antagonism_score,bsh_activity,eps_yield,freeze_dry_survival_rate,notes
+LP_WCFS1,78.5,82.3,15.2,18.5,1,285.0,88.5,Published: Kleerebezem et al. 2003 PNAS
+LR_GG,85.2,79.8,22.1,21.3,1,0.0,91.2,Published: Gorbach & Goldin 1989
+LA_NCFM,72.1,68.4,12.8,16.7,1,0.0,85.3,Published: Altermann et al. 2005 PNAS
+BL_NCC2705,65.3,71.2,9.5,12.4,0,320.0,82.1,Published: Schell et al. 2002 PNAS
+LRE_DSM20016,69.8,74.5,11.3,24.8,1,0.0,79.6,Published: Casas & Dobrogosz 2000

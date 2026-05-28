@@ -1,0 +1,6 @@
+strain_id,species,source,sample_type,preservation_id,notes
+LP_WCFS1,Lactiplantibacillus plantarum,Human intestine,feces,WCFS1,"Reference probiotic strain, fully sequenced"
+LR_GG,Lacticaseibacillus rhamnosus,Human intestine,feces,ATCC 53103,Most studied probiotic strain globally
+LA_NCFM,Lactobacillus acidophilus,Human intestine,feces,ATCC 700396,"Commercial probiotic, acid-tolerant"
+BL_NCC2705,Bifidobacterium longum,Human infant gut,feces,NCC2705,"Infant gut colonizer, EPS producer"
+LRE_DSM20016,Limosilactobacillus reuteri,Human intestine,feces,DSM 20016,"Reuterin producer, anti-pathogen activity"
